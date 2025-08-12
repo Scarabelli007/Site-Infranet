@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InfraNet - Soluções em Tecnologia</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, #003566, #001d3d);
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background: #001d3d;
+            padding: 0.5rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        nav div {
+            position: relative;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #003566;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #001d3d;
+            min-width: 220px;
+            z-index: 1;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .dropdown-content a {
+            display: block;
+            padding: 10px 14px;
+        }
+        .dropdown-content a:hover {
+            background: #003566;
+        }
+        nav div:hover .dropdown-content {
+            display: block;
+        }
+        section {
+            padding: 3rem 1rem;
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #003566;
+            margin-bottom: 1rem;
+        }
+        p {
+            font-size: 1.1rem;
+        }
+        footer {
+            background: #001d3d;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 40px;
+        }
+        .cta {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .cta a {
+            background: #003566;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: background 0.3s;
+        }
+        .cta a:hover {
+            background: #00509d;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>InfraNet - Soluções em Tecnologia</h1>
+        <p>Excelência em infraestrutura, segurança e suporte para seu negócio</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <div>
+            <a href="#servicos">Nossos Serviços ▾</a>
+            <div class="dropdown-content">
+                <a href="#manutencao">Manutenção de Computadores</a>
+                <a href="#workstations">Implementação de Workstations</a>
+                <a href="#redes">Infraestrutura de Redes</a>
+                <a href="#cftv">Sistemas de CFTV</a>
+            </div>
+        </div>
+        <a href="#contato">Contato</a>
+        <a href="#sobre">Quem Somos</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Quem Somos?</h2>
+        <p>Somos a InfraNet, especialistas na instalação de workstations, manutenção de computadores, infraestrutura de redes e sistemas de monitoramento. Nosso compromisso é oferecer soluções tecnológicas modernas e eficientes, garantindo que cada cliente tenha suporte de qualidade, segurança e desempenho de ponta.</p>
+    </section>
+
+    <section id="manutencao">
+        <h2>Manutenção de Computadores</h2>
+        <p>Realizamos manutenção preventiva e corretiva, limpeza interna e otimização de sistemas, prolongando a vida útil dos equipamentos e evitando paradas inesperadas. Trabalhamos com diagnóstico avançado e soluções rápidas para manter seu trabalho sempre em andamento.</p>
+    </section>
+
+    <section id="workstations">
+        <h2>Implementação de Workstations</h2>
+        <p>Desenvolvemos estações de trabalho personalizadas para cada necessidade, com configuração otimizada, montagem profissional e integração de sistemas, proporcionando ambientes de trabalho eficientes e de alta performance.</p>
+    </section>
+
+    <section id="redes">
+        <h2>Infraestrutura de Redes</h2>
+        <p>Projetamos e implantamos redes estruturadas seguras e velozes. Desde cabeamento até configuração de servidores, garantimos conectividade estável e segura, com suporte especializado para expansão futura.</p>
+    </section>
+
+    <section id="cftv">
+        <h2>Sistemas de CFTV</h2>
+        <p>Instalamos câmeras e sistemas de monitoramento modernos, com acesso remoto e gravação em nuvem. Nossas soluções oferecem segurança 24 horas, com imagens nítidas e confiabilidade total.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Fale conosco para solicitar um orçamento ou esclarecer dúvidas. Nossa equipe de especialistas está à disposição para entender sua necessidade e oferecer a solução ideal.</p>
+    </section>
+
+    <div class="cta">
+        <h3>Pronto para transformar sua infraestrutura?</h3>
+        <a href="https://wa.me/5531982758128" target="_blank">Conheça Nossos Serviços</a>
+    </div>
+
+    <footer>
+        <p>InfraNet &copy; 2025 - Desenvolvido com dedicação e inovação</p>
+    </footer>
+</body>
+</html>
